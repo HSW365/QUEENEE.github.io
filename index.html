@@ -534,7 +534,7 @@ footer{
     <li><a href="#pay">Pricing</a></li>
   </ul>
   <div class="nav-right">
-    <a href="mailto:hsw365media@gmail.com?subject=Free Quote" class="btn-ghost" style="display:none" id="quoteBtn">Get a Quote</a>
+    <a href="mailto:info@hsw365.net?subject=Free Quote" class="btn-ghost" style="display:none" id="quoteBtn">Get a Quote</a>
     <a href="signup.html" class="btn-ghost">Log In</a>
     <a href="signup.html" class="btn-cta">Sign Up Free</a>
   </div>
@@ -819,7 +819,7 @@ footer{
           <tr><td>Starter Website Build</td><td>$499 one-time</td><td><a href="https://buy.stripe.com/14A14n2CXbEG3ga9ZV3VC0b" target="_blank" class="pl">Stripe</a><a href="https://cash.app/$hsw365" target="_blank" class="pl ca">Cash App</a></td></tr>
           <tr><td>Growth Website Build</td><td>$999 one-time</td><td><a href="https://buy.stripe.com/8x2eVdfpJ1022c67RN3VC0c" target="_blank" class="pl">Stripe</a><a href="https://cash.app/$hsw365" target="_blank" class="pl ca">Cash App</a></td></tr>
           <tr><td>Business Website Build</td><td>$1,999 one-time</td><td><a href="https://buy.stripe.com/dRm7sL91lfUW8Au3Bx3VC0d" target="_blank" class="pl">Stripe</a><a href="https://cash.app/$hsw365" target="_blank" class="pl ca">Cash App</a></td></tr>
-          <tr><td>Elite Website Build</td><td>$4,999 — invoiced</td><td><a href="mailto:hsw365media@gmail.com?subject=Elite Build Inquiry" class="pl em">Contact Us</a><a href="https://cash.app/$hsw365" target="_blank" class="pl ca">Cash App</a></td></tr>
+          <tr><td>Elite Website Build</td><td>$4,999 — invoiced</td><td><a href="mailto:info@hsw365.net?subject=Elite Build Inquiry" class="pl em">Contact Us</a><a href="https://cash.app/$hsw365" target="_blank" class="pl ca">Cash App</a></td></tr>
           <tr><td>Starter Maintenance</td><td>$49 / month</td><td><a href="https://buy.stripe.com/cNi14ndhB102cQK4FB3VC0e" target="_blank" class="pl">Stripe</a><a href="https://cash.app/$hsw365" target="_blank" class="pl ca">Cash App</a></td></tr>
           <tr><td>Growth Maintenance</td><td>$99 / month</td><td><a href="https://buy.stripe.com/dRm8wPfpJ4cecQK1tp3VC0f" target="_blank" class="pl">Stripe</a><a href="https://cash.app/$hsw365" target="_blank" class="pl ca">Cash App</a></td></tr>
           <tr><td>Business Maintenance</td><td>$199 / month</td><td><a href="https://buy.stripe.com/6oUfZhb9tbEG2c6c833VC0g" target="_blank" class="pl">Stripe</a><a href="https://cash.app/$hsw365" target="_blank" class="pl ca">Cash App</a></td></tr>
@@ -831,7 +831,7 @@ footer{
         </tbody>
       </table>
       <div class="pay-note">
-        <strong>Cash App payments:</strong> Send to <strong>$hsw365</strong> and include your business name and service in the payment note. You will receive a confirmation email within 1 hour. For the Elite plan, we'll send a custom invoice directly to your email. Questions? Reach us at <strong>hsw365media@gmail.com</strong>
+        <strong>Cash App payments:</strong> Send to <strong>$hsw365</strong> and include your business name and service in the payment note. You will receive a confirmation email within 1 hour. For the Elite plan, we'll send a custom invoice directly to your email. Questions? Reach us at <strong>info@hsw365.net</strong>
       </div>
     </div>
   </div>
@@ -885,9 +885,9 @@ footer{
     <a href="signup.html">Packages</a>
     <a href="#process">Process</a>
     <a href="#pay">Pricing</a>
-    <a href="mailto:hsw365media@gmail.com">Contact</a>
+    <a href="mailto:info@hsw365.net">Contact</a>
   </div>
-  <div class="f-copy">hsw365media@gmail.com &nbsp;&middot;&nbsp; $hsw365 &nbsp;&middot;&nbsp; &copy; 2025 QUEENEE.io — Powered by HSW365Media LLC</div>
+  <div class="f-copy">info@hsw365.net &nbsp;&middot;&nbsp; $hsw365 &nbsp;&middot;&nbsp; &copy; 2025 QUEENEE.io — Powered by HSW365Media LLC</div>
 </footer>
 
 <!-- CHAT WIDGET -->
@@ -1067,7 +1067,7 @@ function getResponse(msg){
   if(m.indexOf('pay')>-1||m.indexOf('deposit')>-1){botSay(FAQ_ANSWERS.payment);return;}
   if(m.indexOf('long')>-1||m.indexOf('time')>-1||m.indexOf('fast')>-1||m.indexOf('quick')>-1){botSay(FAQ_ANSWERS.timeline);return;}
   if(m.indexOf('store')>-1||m.indexOf('commerce')>-1||m.indexOf('sell')>-1||m.indexOf('shop')>-1){botSay(FAQ_ANSWERS.ecommerce);return;}
-  botSay("Good question — for anything specific to your situation, email hsw365media@gmail.com and we'll get back same day. In the meantime, do you currently have a website?");
+  botSay("Good question — for anything specific to your situation, email info@hsw365.net and we'll get back same day. In the meantime, do you currently have a website?");
   renderOptions([
     {label:'No website yet',action:function(){noSite();}},
     {label:'Need an upgrade',action:function(){upgrade();}}
@@ -1085,7 +1085,7 @@ function submitMsg(){
     addMsg(txt,'u');
     var subject=encodeURIComponent('New QUEENEE.io Lead');
     var body=encodeURIComponent('Lead info: '+txt+'\nInterest: '+(lead.interest||'-')+'\nBusiness type: '+(lead.businessType||'-'));
-    window.location.href='mailto:hsw365media@gmail.com?subject='+subject+'&body='+body;
+    window.location.href='mailto:info@hsw365.net?subject='+subject+'&body='+body;
     botSay("Got it — opening your email now to send that to us. We'll follow up today.");
     inp.removeAttribute('data-mode');
     inp.placeholder='Ask a question...';
